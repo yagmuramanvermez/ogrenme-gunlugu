@@ -3,3 +3,4 @@ Hazırladığım öğrenme günlüğünde bilgisayar ve yazılım alanında öğ
 ## Notlar
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 17.12.2026 | QR kodların çalışma mantığı | [qr-kodlar.md](notlar/qr-kodlar.md) |
